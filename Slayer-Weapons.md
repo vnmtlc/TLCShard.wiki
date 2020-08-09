@@ -2,6 +2,8 @@ As Slayer Weapons são armas super-poderosas que chegam a causar dano dobrado em
 
 As armas slayers podem ser craftadas ou achadas em monstros. Geralmente uma arma slayer vem com propriedade “unidentified”, significa que voce precisa usar a skill Item Identification para descobrir qual tipo de Slayer é sua arma.
 
+![Arma com propriedade Slayer](http://tlcshard.com.br/wp-content/uploads/2020/06/Sem-título.png)
+
 Lista de Slayer Groups:
 
 * Repond
