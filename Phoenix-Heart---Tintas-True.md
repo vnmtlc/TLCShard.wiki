@@ -4,4 +4,4 @@ Ao obter um Phoenix Heart, basta ir no vendor tailor e obter um Dye Tub zerado, 
 
 Abaixo segue todas as tintas que podem vir no Phoenix Heart:
 
-![Tintas Disponiveis Phoenix Heart](http://tlcshard.com.br/wp-content/uploads/2020/08/Tintas-Disponiveis-Phoenix-Heart.png)
+![Tintas Disponiveis Phoenix Heart](http://tlcshard.com.br/wp-content/uploads/2020/08/Tintas-Disponiveis-Phoenix-Heart-1.png)
