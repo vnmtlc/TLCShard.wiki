@@ -14,15 +14,16 @@ Por exemplo:
 um zombie tem uma chance predefinida de 1 em 500 de dropar algum item bônus. Se seu Special Loot Drop estiver em 50%, significa que esse mesmo Zombie tera uma chance de 1 em 250 de dropar algum item especial.
 
 # Lista de Itens Especiais
-* -Artefatos (Itens Infernais está incluso aqui)
-* -Mapas
-* -Panos True
-* -Phoenix heart
-* -Gemas e Essences
-* -Crystal Fragment
-* -Szavetra’s Tear
-* -Repair Orb
-* -Power Hour Buffer
-* -Mysterious Weapon e Bow
-* -Magic Masks
-* -Rings
+* Artefatos
+* Itens Infernais
+* Mapas
+* Panos True
+* Phoenix heart
+* Gemas e Essences
+* Crystal Fragment
+* Szavetra’s Tear
+* Repair Orb
+* Power Hour Buffer
+* Mysterious Weapon e Bow
+* Magic Masks
+* Rings
