@@ -1,7 +1,8 @@
 # Gold / SC Increase
 Voce pode aumentar a quantidade de Gold e Silver Coins que encontra nos monstros de varias formas: 
-*Através do beneficio VIP Slayer
-*Consumindo um Power Hour Buffer.
+
+* Através do beneficio VIP Slayer.
+* Consumindo um Power Hour Buffer.
 
 # Special Loot Drop
 O sistema de Special Loot Drop, funciona da seguinte maneira: 
