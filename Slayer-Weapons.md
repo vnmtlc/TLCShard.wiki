@@ -4,6 +4,10 @@ As armas slayers podem ser craftadas ou achadas em monstros. Geralmente uma arma
 
 ![Arma com propriedade Slayer](http://tlcshard.com.br/wp-content/uploads/2020/06/Sem-título.png)
 
+Para mais informações sobre quais monstros pertecem a qual grupo, verifique a informação no site abaixo:
+
+https://www.uoguide.com/Slayer
+
 Lista de Slayer Groups:
 
 * Repond
