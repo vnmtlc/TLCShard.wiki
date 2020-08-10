@@ -30,4 +30,4 @@ As Lutas Ocorrerão as 21:00 de cada dia.
 * Talisman Unico Lord of PvP
 * + Trofeu Exclusivo Lord of PvP com Data e Nome!
 
-Todos os itens com excessão do Trofeu, é repassado caso o jogador não mantenha o título de Lord of PvP na semana seguinte.
+Todos os itens com excessão do Trofeu, serão repassados caso o jogador não mantenha o título de Lord of PvP na semana seguinte.
