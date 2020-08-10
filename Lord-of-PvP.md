@@ -14,8 +14,6 @@ Os participantes ganharão pontos pelo seu desempenho nesses quatro campeonatos.
 * Cada oponente morto em qualquer modalidade = 10 pontos.
 * Cada campeonato ganho = Bonus de +20 pontos.
 
-#################################################################
-
 ## Dias dos Campeonatos
 
 As Lutas Ocorrerão as 21:00 de cada dia.
