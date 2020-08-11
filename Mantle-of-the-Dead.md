@@ -4,36 +4,36 @@ Mantle of the Dead é um Robe Newbie/Indestrutivel/Instransferivel que pode ser 
 
 2- Comprando por 6.000 Donation Coins na TLC Store (Gate localizado na Commerce Room)
 
-Propriedades:
+## Propriedades:
 
--Item Newbie
+* -Item Newbie
 
--Indestrutivel
+* -Indestrutivel
 
-- Instransferivel
+* -Instransferivel
 
-Bonus Inicial:
+## Bonus Inicial:
 
-+10 All Status
+* +10 All Status
 
-Major Level: (Level Maximo: 3)
+### Major Level: (Level Maximo: 3)
 
 Para aumentar o Level Major do seu Robe, fale com June, the Mystic na Commerce Room
 
-Bonus
+### Bonus
 
-+5 All Stats por Level Major
+* +5 All Stats por Level Major
 
-+10% Dano em PVM por Level Major
+* +10% Dano em PVM por Level Major
 
-Minor Level: (Level Maximo: 5)
+### Minor Level: (Level Maximo: 5)
 
 Para aumentar o Level Minor do seu Robe, fale com June, the Mystic na Commerce Room
 
-Bonus
+### Bonus
 
-+1 All Stats por Level Minor
+* +1 All Stats por Level Minor
 
-+10% Dano em PVM por Level Minor
+* +10% Dano em PVM por Level Minor
 
-+10% Redução de Dano Recebido em PVM por Level Minor
+* +10% Redução de Dano Recebido em PVM por Level Minor
