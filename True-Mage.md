@@ -10,7 +10,7 @@ Pensando na diversificação de estilos, venho aqui vos apresentar uma nova Buil
 O Mago só pode equipar Bone Plates e não pode equipar armas cortantes. Porém ele ganha além dos bonus que o robe fornece, dependendo se estiver com o Set Completo, pode ganhar bonus de Spell Damage Increase, que aumenta o poder de fogo de todas as suas magias causadas em Players.
 
 # Bonus Full Set
-* +15% SpellDamage Increase
+* +10% SpellDamage Increase
 * PowerBlow Capable de Black Staff.
 * 2 de Mana por Segundo (Mana Passiva)
 
