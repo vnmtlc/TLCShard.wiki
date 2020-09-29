@@ -5,12 +5,12 @@ Ele ja esta disponivel na Loja Vip (10.000 DC) e também pode ser Craftado utili
 # O Arcane Robe oferece os seguintes status:
 
 ### Level 0
-+10 All Status / +15 Armor / +10.0 Magery
++5 All Status / +15 Armor / +10.0 Magery
 
 ### Level Major
-+5 All Status / +5 Armor (Por Level / Max Level: +3)
++3 All Status / +5 Armor (Por Level / Max Level: +3)
 
 ### Level Minor
-+1 All Status / +5 Armor (Por Level / Max Level: +5)
++1% Spell Damage Increase / +5 Armor (Por Level / Max Level: +5)
 
 Alem de tudo, sera criado um item que permite transferir os Levels de um Robe para Outro. Por exemplo: Voce tem um Death Robe Full, voce vai poder extrair os Levels do Death Robe e aplicar os levels no Arcane Robe.
