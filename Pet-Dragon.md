@@ -5,10 +5,15 @@ Para domesticar um dragão primeiro você precisa encontrar um Mysterious Dragon
 O Que voce precisar saber sobre o sistema:
 
 **Onde dropa:** Destard (Qualquer Level e Qualquer mob)
+
 **Como chocar o ovo:** Para chocar o ovo, basta deixar o ovo no chao. O dragao nascerá no lugar onde o ovo foi deixado.
+
 **Como domestico um Dragao:** Voce precisa de uma Dragon Harp Tame e somente dragões nascidos dos Mysterious Dragon Egg podem ser domesticados.
+
 **Quanto tempo demora pra nascer:** 7 dias, porem em breve sera adicionado um npc que reduzira o tempo de espera por um preço a ser pago.
+
 **Quais dragoes podem nascer:**
+
 - Wyvern
 - Red Dragon
 - Green Dragon
