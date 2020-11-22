@@ -2,6 +2,8 @@
 
 A invasão infernal ocorrerá em Occlo, onde haverá um Gate Disponível na Commerce Room para facilitar o acesso ao evento.
 
+O evento é todo PvM Only, significa que players não podem se matar durante o evento. Ao finalizar, a regiao deixa de ser Pvm Only imediatamente, portanto, cuidado!!
+
 ## Quando?
 
 As invasões infernais não tem horário ou data fixa para ocorrer, a qualquer momento pode-se iniciar uma invasão. Todos os players serão notificados quando Occlo precisar de sua ajuda.
