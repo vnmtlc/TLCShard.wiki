@@ -12,6 +12,8 @@ O Que voce precisar saber sobre o sistema:
 
 **Quanto tempo demora pra nascer:** 7 dias, porem em breve sera adicionado um npc que reduzira o tempo de espera por um preço a ser pago.
 
+**Quantos dragões posso ter:** Voce pode ter quantos dragoes quiser, mas so pode andar com um de cada vez.
+
 **Quais dragoes podem nascer:**
 
 - Wyvern
