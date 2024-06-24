@@ -1,14 +1,15 @@
-Power Hour Buffer é um Scroll que quando consumido dá um bonus de sorte para o jogador.
+Scroll de Beneficio que ativa benefício de Power Hour.
 
-O Power Hour Buffer pode ser comprado na TLC Store, no Vendedor de Reliquias ou trocado por Event Points.
+## Onde Conseguir
+
+* Pode ser comprado nas pedras de recompensas (Monster Hunter ou Arena)
 
 ## Bonus
 
-* +50% Special Loot Drop Increase
-* +25% Gold/SC Drop Increase
-* +2x Pontos para o Ranking PVM ao matar qualquer monstro.
+* +100% XP pro Dexxer Talisman
+* +100% de chance para dropar Talisman
 
 ## Duração
 
-* 2 Horas Corridas. 
+* 1 Hora
 * Não perde ao morrer.
