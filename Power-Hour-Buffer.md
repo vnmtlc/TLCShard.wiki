@@ -1,4 +1,4 @@
-Scroll de Beneficio que ativa benefício de Power Hour.
+Scroll que ativa benefício de Power Hour para o seu personagem.
 
 ## Onde Conseguir
 
