@@ -1,20 +1,25 @@
-O Dexxer Talisman é um Artefato que aumenta muito o poder do jogador de acordo com o level do item.
+O Dexxer Talisman é um equipamento que visa dar um Buff no ataque corpo-a-corpo no PVM.
 
-Custo: 50.000 Silver Coins (Vende na Pedra de Silver Coins, localizada na Commerce Room)
+Nível Máximo: 100
 
-Propriedades:
+Para subir de level, além de acumular XP matando monstros, também precisa utilizar Crystal Fragment. A quantidade de XP e de Crystal Fragment cresce de acordo com o level atual.
 
--Item newbie / Indestrutivel
+Principais funcionalides:
 
--Equipa no Slot do Talisman
+Pontos para serem distribuidos de acordo com o level do seu talisman.
 
--Começa no Level 1 e pode ser upado até o Level 50
+![image](https://github.com/vnmtlc/TLCShard/assets/62800134/bd6e4b61-9631-4f2b-88b4-0793b597715e)
 
--Para upar basta matar monstros ou falar com June, the Mystic na Commerce Room. Ele te dirá quando de Gold ou SC pra upar cada Level.
+Também há uma duas outras áreas que potencializam ainda mais o dano no PVM.
 
-Bonus por Level:
+Gemas:
+A cada 10 níveis no Talisman você desbloqueia 1 espaço para colocar uma Gema Talisman
+As gemas talisman podem ser obtidas através de loots raros ou adquiridos nas pedras de recompensas fazendo quest ou ganhando pontos nos campeonatos PVP.
+![image](https://github.com/vnmtlc/TLCShard/assets/62800134/a60f5a52-07e6-43c5-98a5-a1259246fcce)
 
-0.3 All Combats por Level
+Elementals:
+A cada 10 níveis no Talisman você pode desbloquear uma função elemental no seu talisman.
+Para desbloquear um level de elemental voce precisa de 1 Elemental Fragment + 500.000 Gold. O custo de desbloqueio aumenta conforme o level do talisman.
+![image](https://github.com/vnmtlc/TLCShard/assets/62800134/8cc1aa77-2f1d-4974-adfb-b8ad491c8e17)
 
-1 de Dano contra monstros por Level
  
