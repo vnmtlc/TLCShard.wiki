@@ -7,7 +7,7 @@ com o personagem, oferecendo bônus poderosos para quem investe nele.
 
 ## 📍 Onde Obter
 
--   Pode ser adquirido por **50k de Skill Coins (SC)**.
+-   Pode ser adquirido por **50k de Silver Coins (SC)**.
 
 ------------------------------------------------------------------------
 
