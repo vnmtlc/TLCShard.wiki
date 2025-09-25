@@ -1,3 +1,29 @@
-Dungeon da Semana é um sistema que aumenta em 50% a chance de drop de itens especiais, além de aumentar também em 50% a chance de uma criatura nascer paragon.
+# 🏰 Dungeon da Semana
 
-Para acompanhar a Dungeon da Semana, basta digitar .dungeon . Através desse comando, você consegue saber qual é a Dungeon da Vez e até mesmo saber quando será novamente a vez da sua dungeon favorita.
+O sistema de **Dungeon da Semana** traz um incentivo especial para
+explorar diferentes dungeons no servidor, aumentando recompensas e
+desafios.
+
+------------------------------------------------------------------------
+
+## 📈 Benefícios
+
+-   **+50% de chance** de drop de **itens especiais**.\
+-   **+50% de chance** de criaturas nascerem **Paragon**.
+
+------------------------------------------------------------------------
+
+## 💡 Como Acompanhar
+
+-   Digite o comando **.dungeon** no jogo.\
+-   Esse comando mostra:
+    -   Qual é a **Dungeon da Vez**.\
+    -   Quando será novamente a vez da sua **dungeon favorita**.
+
+------------------------------------------------------------------------
+
+## ✅ Resumo
+
+-   Sistema rotativo de dungeons.\
+-   Aumenta chance de **loot especial** e **Paragons**.\
+-   Acompanhe facilmente usando **.dungeon**.
