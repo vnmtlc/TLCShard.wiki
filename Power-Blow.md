@@ -16,7 +16,7 @@ Além do dano base (**X**) causado a cada golpe, existe uma chance de aplicar o 
 Se você estiver utilizando uma **Kryss** (Skill Primária: *Fencing*):
 - Cada golpe retira **X de Stamina** do oponente  
 - Além disso, existe **10% de chance** de ativar o Power Blow  
-- Se a skill de Fencing for **115.0**, a chance sobe para **25%**  
+- Se a skill de Fencing for **120.0**, a chance sobe para **12,5%**
 
 ---
 
