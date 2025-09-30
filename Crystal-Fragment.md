@@ -2,6 +2,5 @@ Crystal Fragment é um recurso raro que é utilizado principalmente para fazer o
 
 ## Onde conseguir:
 * Mapas de Tesouro.
-* Qualquer Mob através do Special Loot Drop.
+* Matando monstros.
 * Eventos.
-* Pedra de Recompensa de Quest e Arena
