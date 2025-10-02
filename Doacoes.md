@@ -3,7 +3,9 @@
 Atualmente temos uma meta mensal de R$ 300,00 para cobrir os custos de hospedagem do servidor.
 
 🔹 Toda contribuição, por menor que seja, ajuda a manter a comunidade ativa e o servidor funcionando sem interrupções.
+
 🔹 As doações são voluntárias e não obrigatórias.
+
 🔹 100% do valor arrecadado será destinado ao pagamento da hospedagem.
 
 🎯 Meta mensal: R$ 300,00
