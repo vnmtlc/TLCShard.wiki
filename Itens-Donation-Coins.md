@@ -19,8 +19,9 @@ Abaixo está a lista completa de itens disponíveis e seus respectivos preços:
 | **VIP Time Deed** |  Concede beneficios vip por 30 dias | | **2.500 DC** |
 
 
-📝 **Observação:**  
-Os itens VIP concedem bônus de atributos, mas **não acumulam** entre itens do mesmo tipo ou layer.
+📝 **Observação:** 
+- As vestimentas VIP só podem ser equipadas por jogadores com tempo VIP Ativo
+- Os itens VIP concedem bônus de atributos, mas **não acumulam** entre itens do mesmo tipo ou layer.
 
 ---
 
@@ -46,4 +47,3 @@ Fique atento aos anúncios no **Discord** e nas **patch notes oficiais** do serv
 - Os bônus de atributos **não se acumulam** entre itens do mesmo tipo.  
 - Itens VIP são **conta-bound (não transferíveis)**.  
 - O uso de Donation Coins é **opcional** e serve como forma de **apoio ao servidor**, sem gerar vantagens desbalanceadas.
-- As vestimentas VIP só podem ser equipadas por jogadores com tempo VIP Ativo
