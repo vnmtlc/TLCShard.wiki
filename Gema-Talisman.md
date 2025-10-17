@@ -19,3 +19,6 @@ Gema Talisman é um item raro que é utilizado para pontencializar o dano do [De
 * Covetous Damage Increase
 * Shame Damage Increase
 * Wrong Damage Increase
+* Powerblow Chance Increase
+* Hellgate Damage Increase
+* Poisoning
