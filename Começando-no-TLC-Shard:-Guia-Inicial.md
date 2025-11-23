@@ -11,6 +11,8 @@ Para logar, configure seu assistente (OrionUO, Razor, ClassicUO) com os dados ab
 * **Server IP:** `tlcshard.servegame.com`
 * **Port:** `2594`
 
+Loginserver: `LoginServer=tlcshard.servegame.com,2594`
+
 > Ao entrar, digite Usuário e Senha na tela de login para criar sua conta automaticamente.
 
 <img width="638" height="482" alt="image" src="https://github.com/user-attachments/assets/a3985698-658f-4f11-806f-d75f73065497" />
