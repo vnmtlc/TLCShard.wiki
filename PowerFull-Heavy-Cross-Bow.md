@@ -16,7 +16,8 @@ Fazer um desses não é para qualquer um. Exige o nível máximo de craft e mate
 
 **Requisito de Skill:**
 * **120.0 Tinkering**
-*(Nota: Como o cap normal é 100.0, você precisará de bracelete +10 Bowcraft e adaga +10 Bowcraft ).*
+
+*Nota: Como o cap normal é 100.0, você precisará de bracelete +10 Bowcraft e adaga +10 Bowcraft.*
 
 **Materiais Necessários:**
 
