@@ -10,7 +10,7 @@ Lembre-se: Para minerar os níveis mais altos, você precisará ultrapassar o li
 
 A lista segue a ordem de dificuldade, do mais básico ao mais raro.
 
-| Nível | Nome do Minério |
+Nível | Nome do Minério
 
  **1**  Iron 
 
