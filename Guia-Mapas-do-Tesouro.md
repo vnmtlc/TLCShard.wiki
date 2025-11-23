@@ -9,6 +9,9 @@ Existem duas formas principais de obter um mapa do tesouro:
 * **Matando Monstros:** Drop aleatório em diversas criaturas.
 * **Pescando:** Ao encontrar uma *SOS Bottle* no mar.
 
+<img width="162" height="144" alt="image" src="https://github.com/user-attachments/assets/dac30ef4-813a-41f0-bd55-b6cebd6e4f7f" />
+
+
 <img width="283" height="272" alt="image002" src="https://github.com/user-attachments/assets/2c871ab1-4512-45d5-8504-03b1174e31ef" />
 
 ---
