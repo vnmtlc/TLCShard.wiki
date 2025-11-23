@@ -10,7 +10,7 @@ Conhecido como a arma suprema, o **PFHCB** é, sem dúvidas, o melhor Heavy Cros
 
 ---
 
-## 🛠️ Como Craftar (Receita de Elite)
+## 🛠️ Como Craftar
 
 Fazer um desses não é para qualquer um. Exige o nível máximo de craft e materiais extremamente raros.
 
