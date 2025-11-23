@@ -20,6 +20,9 @@ São pergaminhos mágicos que concedem bônus permanentes para uma skill especí
 
 Os Power Scrolls são vendidos no NPC da commerce room.
 
+<img width="190" height="192" alt="image" src="https://github.com/user-attachments/assets/e62c5cc1-853a-4a69-bab7-4fd32fc05129" />
+
+
 <img width="384" height="423" alt="image" src="https://github.com/user-attachments/assets/292a160d-37a6-4758-b245-39fd07945ef7" />
 
 Você pode obtê-los por gold coins ou silver coins. 
