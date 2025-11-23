@@ -43,6 +43,6 @@ O que torna essa arma mortal não é apenas o dano base, mas o efeito passivo a 
 
 ### Por que isso é fatal?
 No PvP do TLC, ficar com **0 de Stamina** significa que você não consegue se movimentar.
-* **O Combo:** O inimigo toma tiros até drenar os status -> Fica sem Stamina (Trava no lugar) -> Fica sem Mana (Não castar magias) -> **Morte Certa**.
+* **O Combo:** O inimigo toma tiros até drenar os status -> Fica sem Stamina (Trava no lugar) -> Fica sem Mana (Não consegue castar magias) -> **Morte Certa**.
 
 ---
