@@ -15,7 +15,7 @@ Conhecido como a arma suprema, o **PFHCB** é, sem dúvidas, o melhor Heavy Cros
 Fazer um desses não é para qualquer um. Exige o nível máximo de craft e materiais extremamente raros.
 
 **Requisito de Skill:**
-* **120.0 Tinkering**
+* **120.0 Bowcraft**
 
 *Nota: Como o cap normal é 100.0, você precisará de bracelete +10 Bowcraft e adaga +10 Bowcraft.*
 
