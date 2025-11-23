@@ -36,7 +36,7 @@ Para logar, configure seu assistente (OrionUO, Razor, ClassicUO) com os dados ab
 Existem dois caminhos para enriquecer no TLC:
 
 ### 1. O Caminho Seguro (Macro)
-O shard permite macros 100% AFK. Você pode minerar, cortar lenha ou pescar.
+O shard permite macros 100% AFK. Você pode minerar, cortar lenha, pescar etc.
 * **Vantagem:** Renda garantida e segura.
 * **Como:** Use os "Braceletes de Skill" com Power Scrolls para aumentar sua skill e conseguir recursos mais raros.
 * **Onde vender:** NPCs específicos compram esses recursos como por exemplo em minoc: Compro Seus Ores! (Ore), Marceneiro (Logs) e em Britain: Fisherman (Steaks de peixes, golden fishes).
