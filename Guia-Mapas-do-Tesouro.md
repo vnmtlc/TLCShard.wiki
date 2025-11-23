@@ -71,7 +71,9 @@ O client **OrionUO** facilita muito a vida do caçador de tesouros. Siga os pass
 
 ## 5. Combate e Loot
 
-Assim que o baú sair totalmente, dê um clique duplo nele. **Prepare-se!** Os guardiões do tesouro irão spawnar imediatamente.
+Assim que o baú sair totalmente, dê um clique duplo nele. 
+
+**Prepare-se!** Os guardiões do tesouro irão spawnar imediatamente.
 
 <img width="584" height="451" alt="image030" src="https://github.com/user-attachments/assets/ffa1984f-3acb-4461-bc05-f617c7911f5c" />
 
