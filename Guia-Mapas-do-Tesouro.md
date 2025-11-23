@@ -10,7 +10,7 @@ Encontrar tesouros é uma ótima atividade para ganhar itens e XP.
 
 Existem duas formas principais de obter um mapa do tesouro:
 * **Matando Monstros:** Drop aleatório em diversas criaturas.
-* **Pescando:** Ao encontrar uma *SOS Bottle* no mar.
+* **Pescando:** Ao encontrar uma *SOS Bottle* pescando no mar.
 
 <img width="162" height="144" alt="image" src="https://github.com/user-attachments/assets/dac30ef4-813a-41f0-bd55-b6cebd6e4f7f" />
 
