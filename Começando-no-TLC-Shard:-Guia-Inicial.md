@@ -5,6 +5,7 @@ Bem-vindo ao TLC! Um shard rápido, focado em ação e com sistemas facilitados 
 ## 🔌 Como Conectar (IMPORTANTE)
 
 Para logar, configure seu assistente (OrionUO, Razor, ClassicUO) com os dados abaixo.
+
 **Atenção:** A porta de conexão mudou recentemente!
 
 * **Server IP:** `tlcshard.servegame.com`
