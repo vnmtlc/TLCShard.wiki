@@ -83,4 +83,6 @@ Matando todos os guardiões, o baú estará destrancado. Aproveite o loot!
 * **Nível 1 a 5:** Dropam pelo mundo (Monstros/ SOS Bottles).
 * **Nível 6:** Só é obtido com sorte, encontrando dentro de baús de Nível 5.
 
-Quanto maior o nível, mais fortes são os guardiões e melhor a recompensa. **Boa caçada!**
+Quanto maior o nível, mais fortes são os guardiões e melhor a recompensa. 
+
+**Boa caçada!**
