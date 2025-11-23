@@ -39,13 +39,16 @@ Também podem ser obtidos matando monstros ou fazendo mapas do tesouro:
 Diferente de outros shards onde o scroll sobe o seu limite ("Cap"), aqui ele é usado para adicionar pontos a um item especial.
 
 1.  **Adquira o Bracelete:** Compre um **Bracelete de Skill** (disponível na Commerce Room ou com outros jogadores).
+
 2.  **Adicione o Scroll:** Dê um clique no bracelete e selecione o Power Scroll.
+
 3.  **Evolução:** O valor do scroll (+0.5 ou +1.0) será somado ao bracelete.
+
     * *Exemplo:* Bracelete virgem (0.0) + Scroll 1.0 de Lumberjacking  = Bracelete +1.0 de Lumberjacking.
     * *Exemplo:* Bracelete +5.0 + Scroll 0.5 = Bracelete +5.5.
 
 ### ⚠️ Regras Importantes
-* **Limite Máximo:** O bracelete acumula bónus até o máximo de **+10.0**.
+* **Limite Máximo:** O bracelete acumula bónus até o máximo de **+10.0**
 * **Skills:** Você deve usar scrolls da mesma skill para o mesmo bracelete.
 
 ---
