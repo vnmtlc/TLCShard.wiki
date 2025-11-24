@@ -44,9 +44,11 @@ O shard permite macros 100% AFK. Você pode minerar, cortar lenha, pescar etc.
 * **Como:** Use os "Braceletes de Skill" com Power Scrolls para aumentar sua skill e conseguir recursos mais raros.
 * **Onde vender:** NPCs específicos compram esses recursos como por exemplo em minoc: Compro Seus Ores! (Ore), Marceneiro (Logs) e em Britain: Fisherman (Steaks de peixes, golden fishes).
 
-**Ponto Importante sobre Macro: Para você macroar sem problemas você precisa digitar .worker em uma área safe para entrar em modo de worker.**
-
-<img width="331" height="51" alt="image" src="https://github.com/user-attachments/assets/14600770-c66f-437d-90ed-0b8ec2adc379" />
+> **⚠️ Aviso Importante: Modo Worker**
+>
+> Digite .worker para macroar sem problemas, você receberá essa mensagem confirmando:
+>
+> *"Modo worker habilitado! Voce nao podera atacar e nem soltar magia enquanto estiver no modo worker."*
 
 
 ### 2. O Caminho da Riqueza (PvM High End)
