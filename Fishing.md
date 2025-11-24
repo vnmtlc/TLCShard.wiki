@@ -39,8 +39,8 @@ Estes peixes são raros e valiosos.
 * **Magical Fish:** Peixe mágico que concede bônus ao ser consumido.
 
 ### 2. Onde Vender?
-* Procure o NPC **Fisherman** nas docas (Docks) de Britain ou Minoc.
-* Ele compra seus peixes normais (Steaks) e os valiosos Golden Fishes.
+* Procure o NPC **Fisherman** nas docas de cidades como Britain.
+* Ele compra seus peixes cortados (Steaks) e os valiosos Golden Fishes.
 
 ### 3. Navegação
 Embora seja possível pescar da margem, para conseguir os melhores itens, recomenda-se comprar um barco no NPC **Shipwright**.
