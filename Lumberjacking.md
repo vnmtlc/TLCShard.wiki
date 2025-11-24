@@ -2,7 +2,7 @@
 
 Assim como na mineração, as florestas do TLC escondem madeiras raras essenciais para crafters e guerreiros.
 
-Para extrair as madeiras de nível alto (Hickory, Hard Maple), você precisará ultrapassar o limite de **100.0 de Skill**, utilizando **Braceletes de Skill** ou machados +10.
+Para extrair as madeiras de nível alto, você precisará ultrapassar o limite de **100.0 de Skill**, utilizando **Braceletes de Skill** ou machados +10.
 
 ---
 
