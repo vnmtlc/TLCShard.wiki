@@ -46,7 +46,7 @@ O shard permite macros 100% AFK. Você pode minerar, cortar lenha, pescar etc.
 
 **Ponto Importante sobre Macro: Para você macroar sem problemas você precisa digitar .worker em uma área safe para entrar em modo de worker.**
 
-<img width="331" height="61" alt="image" src="https://github.com/user-attachments/assets/a82a67ac-c8a0-4132-b4f3-b2020598bf28" />
+<img width="331" height="51" alt="image" src="https://github.com/user-attachments/assets/14600770-c66f-437d-90ed-0b8ec2adc379" />
 
 
 ### 2. O Caminho da Riqueza (PvM High End)
