@@ -37,6 +37,6 @@ Iniciante precisando de gold?
 * Ele compra seus **Logs comuns** por um bom preço.
 
 
-Exemplo de minoc:
+Exemplo de Minoc:
 
 <img width="209" height="166" alt="image" src="https://github.com/user-attachments/assets/c19a4cdf-f71b-425b-b538-570543d52673" />
