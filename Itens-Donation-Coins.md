@@ -10,13 +10,13 @@ Abaixo está a lista completa de itens disponíveis e seus respectivos preços:
 
 | Item | Bônus | Slot / Layer | Preço |
 |------|--------|---------------|--------|
-| **VIP Intelligence Cloak** | 🧠 +5 Intelligence | Capa | **2.500 DC** |
-| **VIP Intelligence Quiver** | 🧠 +5 Intelligence | Capa (alternativo à cloak) | **2.500 DC** |
-| **VIP Half Apron** | 💪 +5 Strength | Half Apron | **2.500 DC** |
-| **VIP Woodland Belt** | 💪 +5 Strength | Half Apron (alternativo ao apron) | **2.500 DC** |
-| **VIP Sandals** | ⚡ +5 Dexterity | Sandals | **2.500 DC** |
+| **VIP Intelligence Cloak** | 🧠 +5 Intelligence | Capa | **2500 DC** |
+| **VIP Intelligence Quiver** | 🧠 +5 Intelligence | Capa (alternativo à cloak) | **2500 DC** |
+| **VIP Half Apron** | 💪 +5 Strength | Half Apron | **2500 DC** |
+| **VIP Woodland Belt** | 💪 +5 Strength | Half Apron (alternativo ao apron) | **2500 DC** |
+| **VIP Sandals** | ⚡ +5 Dexterity | Sandals | **2500 DC** |
 | **VIP Elven Boots** | ⚡ +5 Dexterity | Botas (alternativo às sandals) | **2.500 DC** |
-| **VIP Time Deed** |  Concede beneficios vip por 30 dias | | **2.500 DC** |
+| **VIP Time Deed** |  Concede beneficios vip por 30 dias | | **2500 DC** |
 
 
 📝 **Observação:** 
@@ -29,11 +29,11 @@ Abaixo está a lista completa de itens disponíveis e seus respectivos preços:
 
 | Item | Função | Preço | Descrição |
 |------|---------|--------|------------|
-| **Dexxer Talisman (Level 1)** | 🗡️ Equipável | **6.000 DC** | Talisman inicial voltado para personagens corpo a corpo. |
+| **Dexxer Talisman (Level 1)** | 🗡️ Equipável | **1500 DC** | Talisman inicial voltado para personagens corpo a corpo. |
 | **Extract Hue Tube** | 🎨 Consumo único | **2500 DC** | Extrai **1 carga de tinta** de uma vestimenta colorida. |
 | **Tinta Corporal** | 🧴 Cosmético | **1500 DC** | Permite **pintar o corpo** do personagem. |
 | **Tinta Capital** | 💈 Cosmético | **1500 DC** | Permite **pintar cabelo e barba**. |
-| **Ethereal Mount Deed** | 🐴 Utilitário | **5.000 DC** | Resgata uma **montaria etérea básica**, permanente. |
+| **Ethereal Mount Deed** | 🐴 Utilitário | **5000 DC** | Resgata uma **montaria etérea básica**, permanente. |
 
 ---
 
