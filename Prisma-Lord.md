@@ -35,7 +35,15 @@ Com os True Cloths em mãos, você tem dois caminhos: **Melhorar o Death Shroud*
 
 ### 1. Sistema de Upgrade
 Os panos são utilizados como "combustível" para evoluir o* **Death Shroud**
+Basta ir na commerce room e encontrar esse NPC
 
+<img width="197" height="117" alt="image" src="https://github.com/user-attachments/assets/1627bbb1-080a-499d-a6e3-f6cb794cfa97" />
+
+Dê 2 cliques nele e verá uma tela parecida com essa:
+
+<img width="297" height="200" alt="image" src="https://github.com/user-attachments/assets/fc1981c8-3dd4-4a57-99e1-7e1a9b1ad762" />
+
+Tendo os panos na backpack é só aceitar. 
 
 ### 2. Crafting (Tailoring)
 Utilizando o menu de **Tailoring**, você pode transformar esses panos em vestimentas com Bônus de Status.
