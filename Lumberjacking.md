@@ -35,3 +35,5 @@ Você pode atingir o nível necessário de duas formas:
 Iniciante precisando de gold?
 * Procure o NPC **Marceneiro** (Carpenter) nas cidades.
 * Ele compra seus **Logs comuns** por um bom preço.
+
+<img width="209" height="166" alt="image" src="https://github.com/user-attachments/assets/c19a4cdf-f71b-425b-b538-570543d52673" />
