@@ -34,7 +34,7 @@ Diferente dos panos comuns, eles possuem poder mágico latente.
 Com os True Cloths em mãos, você tem dois caminhos: **Melhorar o Death Shroud** ou **Craftar Roupas True**.
 
 ### 1. Sistema de Upgrade
-Os panos são utilizados como "combustível" para evoluir o* **Death Shroud**
+Os panos são utilizados como "combustível" para evoluir o **Death Shroud**
 Basta ir na commerce room e encontrar esse NPC
 
 <img width="197" height="117" alt="image" src="https://github.com/user-attachments/assets/1627bbb1-080a-499d-a6e3-f6cb794cfa97" />
