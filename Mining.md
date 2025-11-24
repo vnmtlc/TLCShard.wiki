@@ -52,7 +52,7 @@ Nível | Nome do Minério
 
 **10** Infernal *(Exclusivo HellGate)*
 
-<img width="146" height="123" alt="image" src="https://github.com/user-attachments/assets/15fdb708-56e3-496e-80fb-71ed07bcdc55" />
+<img width="135" height="93" alt="image" src="https://github.com/user-attachments/assets/8122e41a-e5a5-43c6-8738-3f6bf7fb8a6c" />
 
 
 **11** Titan
