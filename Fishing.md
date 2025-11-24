@@ -45,4 +45,4 @@ Estes peixes são raros e valiosos.
 ### 3. Navegação
 Embora seja possível pescar da margem, para conseguir os melhores itens, recomenda-se comprar um barco no NPC **Shipwright**.
 
-🏴‍☠️ Tome cuidado com os piratas 🏴‍☠️
+🏴‍☠️ **Tome cuidado com os piratas** 🏴‍☠️
