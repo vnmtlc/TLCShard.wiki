@@ -30,7 +30,7 @@ Para logar, configure seu assistente (OrionUO, Razor, ClassicUO) com os dados ab
 
 1.  **Status e Skills:** Você já nasce com **100 em todos os Status** (Str/Dex/Int).
 2.  **Promoção:** Digite ".promocao" assim que nascer para escolher skills GM (Grandmaster) instantaneamente.
-3.  **Kit Inicial:** Entre no Discord e peça ao Admin **vnM** o kit inicial para te auxiliar.
+3.  **Kit Inicial:** Entre no Discord e peça ao Admin **vnM**, vulgo Xandao, o kit inicial para te auxiliar.
 
 ---
 
