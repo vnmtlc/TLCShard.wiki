@@ -7,39 +7,34 @@ com o personagem, oferecendo bônus poderosos para quem investe nele.
 
 ## 📍 Onde Obter
 
--   Pode ser adquirido por **50k de Silver Coins (SC)**.
+-   Pode ser adquirido por:
+**10k de Silver Coins (SC)** ou
+**2kk de Gold Coins (GC)** ou
+**1,5k de Donation Coins (DC)**
 
 ------------------------------------------------------------------------
 
 ## 📈 Progressão de Nível
 
--   O talisman **não possui limite de level**.\
+-   O talisman **não possui limite de level**.
 -   Todos os atributos possuem **limite de pontos**, **exceto** o
     atributo de **Bonus Damage PvM**, que pode crescer indefinidamente.
 
 ### Como Upar
 
--   Matando monstros normalmente.\
+-   Matando monstros normalmente.
 -   Usando **Crystal Fragment**:
-    -   Clique 2x no **Crystal Fragment**.\
-    -   Clique no **Dexxer Talisman**.\
+    -   Clique 2x no **Crystal Fragment**.
+    -   Clique no **Dexxer Talisman**.
     -   Você receberá **25.000 XP** instantaneamente.
 
 ------------------------------------------------------------------------
 
 ## 💎 Slots de Gemas
 
--   A cada **10 níveis**, um **slot de Gema Talisman** é liberado.\
+-   A cada **10 níveis**, um **slot de Gema Talisman** é liberado.
 -   As **Gemas Talisman** podem ser engastadas no talisman para conceder
     **bônus adicionais** ao personagem.
 
 ------------------------------------------------------------------------
-
-## ✅ Resumo
-
--   Preço: **50k SC**.\
--   Sem limite de nível.\
--   Atributos com limite de pontos, exceto **Bonus Damage PvM**.\
--   Upa com monstros ou **Crystal Fragments** (+25.000 XP cada).\
--   **Slots de gemas** liberados a cada 10 níveis.\
--   Gemas fornecem **bônus extras**.
+<img width="606" height="597" alt="image" src="https://github.com/user-attachments/assets/5a3aa0b7-a7f2-48ea-979b-ae48fe5081e4" />
