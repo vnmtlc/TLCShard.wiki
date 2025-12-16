@@ -6,9 +6,10 @@ Gema Talisman é um item raro que é utilizado para pontencializar o dano do [De
 * Mapas de Tesouro
 * Hellgate
 * Eventos
+* E muito mais...
 
 ## Possíveis Bonus
-* Damage Increase (Boss)
+* Damage Increase (Boss) 
 * Damage Taken Reduction (Boss)
 * Destard Damage Increase
 * Deceit Damage Increase
@@ -19,6 +20,8 @@ Gema Talisman é um item raro que é utilizado para pontencializar o dano do [De
 * Covetous Damage Increase
 * Shame Damage Increase
 * Wrong Damage Increase
+* Palace of Paraxosymus Damage Increase
+* Terathan Keep Damage Increase
 * Powerblow Chance Increase
 * Hellgate Damage Increase
 * Poisoning
