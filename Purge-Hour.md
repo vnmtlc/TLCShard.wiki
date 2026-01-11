@@ -2,7 +2,7 @@
 
 ## 📖 Visão Geral
 
-O **Purge Hour** é um sistema especial desenvolvido para incentivar o **PvP ativo** no servidor de Ultima Online. Durante um período diário específico, os jogadores têm acesso a loot gratuito focado em PvP, promovendo combates intensos e maior movimentação no mundo do jogo.
+O **Purge Hour** é um sistema especial desenvolvido para incentivar o **PvP ativo** no TLC Shard. Durante um período diário específico, os jogadores têm acesso a loot gratuito focado em PvP, promovendo combates intensos e maior movimentação no mundo do jogo.
 
 ---
 
