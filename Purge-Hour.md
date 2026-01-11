@@ -1,4 +1,4 @@
-# 🩸 Purge Hour System
+# 🩸 Purge Hour
 
 ## 📖 Visão Geral
 
