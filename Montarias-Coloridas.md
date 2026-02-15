@@ -64,3 +64,16 @@ Isso significa que:
 - A cor também é **totalmente aleatória**, respeitando o sistema de raridade.
 
 ---
+
+## Localizacao dos Respawns
+
+- Deceit Level 4
+- Shame Level 4
+- Wrong Level 1
+- Covetous Lake
+- Hythloth Level 2
+- Despise Level 3
+- Ice Dungeon Orc Fort
+- Fire Dungeon
+- Destard Level 2
+- Terathan Keep
