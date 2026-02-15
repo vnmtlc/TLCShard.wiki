@@ -1,6 +1,6 @@
 # 🐎 Sistema de Montarias Coloridas
 
-O **Sistema de Montarias Coloridas** funciona de acordo com o _pool_ de tintas raras do **Phoenix Heart**.
+O **Sistema de Montarias Coloridas** funciona de acordo com o _pool_ de tintas raras do **Phoenix Heart** (Vide: https://github.com/vnmtlc/TLCShard/wiki/Phoenix-Heart).
 
 As montarias possuem **status base** de acordo com as montarias normais de cada tipo.  
 > Para verificar os status de uma montaria, utilize a skill **Animal Lore** nela.
