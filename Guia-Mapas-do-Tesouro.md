@@ -58,11 +58,11 @@ Quanto maior o level do mapa, mais dificil sera escavar o bau, aumentando as cha
 
 Cada pa possui 15 usos. Apos os 15 usos, ela se quebra.
 
+Ores que pode fazer pa: Copper, Bronze, Silver, Gold, Mytheril, Titan e Adamantium.
+
 * **Item Necessário:** Ore Alloy Shovel.
 * **Como fazer:** Skill **Blacksmithing** + **200 Ingots do tipo que deseja fazer**.
-
-<img width="512" height="270" alt="image027" src="https://github.com/user-attachments/assets/566bc575-81b1-4143-9ec1-4e4f8af56cd9" />
-<img width="182" height="172" alt="image026" src="https://github.com/user-attachments/assets/094e9dc2-7cbb-423b-b6bc-2bf94f029ddd" />
+<img width="535" height="424" alt="image" src="https://github.com/user-attachments/assets/ab329296-37c5-4feb-9c44-d3854ca8c44c" />
 
 **Como cavar:**
 1. Chegue nas coordenadas exatas.
