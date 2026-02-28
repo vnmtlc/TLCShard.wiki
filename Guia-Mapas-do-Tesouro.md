@@ -52,8 +52,14 @@ O client **OrionUO** facilita muito a vida do caçador de tesouros. Siga os pass
 ## 4. Cavando o Tesouro (Item Especial)
 ⚠️ **Atenção:** Você precisa de uma pá especial para desenterrar o baú!
 
-* **Item Necessário:** Pá de Copper.
-* **Como fazer:** Skill **Tinkering** + **200 Copper Ingots**.
+As pas de tesouro podem ser feitas de diversos ores. Quanto melhor a qualidade do Ore, maior a chance de cavar o tesouro na primeira tentativa.
+
+Quanto maior o level do mapa, mais dificil sera escavar o bau, aumentando as chances de nascer Earth Elemental durante a cavada.
+
+Cada pa possui 15 usos. Apos os 15 usos, ela se quebra.
+
+* **Item Necessário:** Ore Alloy Shovel.
+* **Como fazer:** Skill **Blacksmithing** + **200 Ingots do tipo que deseja fazer**.
 
 <img width="512" height="270" alt="image027" src="https://github.com/user-attachments/assets/566bc575-81b1-4143-9ec1-4e4f8af56cd9" />
 <img width="182" height="172" alt="image026" src="https://github.com/user-attachments/assets/094e9dc2-7cbb-423b-b6bc-2bf94f029ddd" />
